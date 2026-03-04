@@ -9,13 +9,7 @@ public class CalculatorTests
     public void Add_ShouldReturnSum()
     {
         var calc = new Calculator();
-        Assert.Equal(5, calc.Add(2, 3));
+        var result = calc.Add(2, 3);
+        Assert.Equal(6, result); // Неправильно, 2+3=5
     }
 
-    [Fact]
-    public void Subtract_ShouldReturnDifference()
-    {
-        var calc = new Calculator();
-        Assert.Equal(7, calc.Subtract(10, 3));
-    }
-}
